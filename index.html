@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Pokemon - Pikachu</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+
+    <header>
+        <h2>Pokémon <span><i class="ri-menu-fill"></i></span></h2>
+
+    </header>
+
+
+    <div class="main-box">
+
+
+        <div class="left-side">
+            <p class="small-text">POKEMON GEN I</p>
+            <h1>Pikachu</h1>
+            <p class="description">
+                Pikachu is an Electric-type Pokémon.
+                They are small, chubby and cute mouse-like Pokémon
+                covered by yellow fur.
+            </p>
+            <p class="counter">— 01 / 08</p>
+
+
+            <div class="pokeball"></div>
+        </div>
+
+
+        <div class="right-side">
+
+
+            <div class="dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+
+        </div class="pikachu img">
+
+        <img class="pikachu"
+            src="data:image/png;base64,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"
+            alt="Pikachu" />
+
+    </div>
+
+</body>
+
+</html>
